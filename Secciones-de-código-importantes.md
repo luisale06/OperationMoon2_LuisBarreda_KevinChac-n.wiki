@@ -1,1 +1,5 @@
-![Move_obstacle](https://drive.google.com/file/d/1oW9hWUVL4t6YMzthmxwCYj3e4uVgifcp/view?usp=sharing)
+Proyectiles
+Para este caso se implementó mediante el estatuto While cuya función era que la función se implementara de manera infinita hasta su break (que el jugador pierda sería el caso), luego de esto mediante la implementación de los comandos “.coords” y “.move” la imagen de los ovnis ( Los proyectiles a esquivar en este caso) se logran mover para lugares aleatorios cada uno por separado, posterior a esto mediante el uso de la biblioteca random se logra generar números aleatorios cuya función es asignarse para que las direcciones y velocidad de cada proyectil sea diferente y varíe dependiendo de este mismo. Para finalizar mediante el uso de pygame se pudieron agregar los sonidos correspondientes.
+
+Vehículo del usuario
+Para el movimiento de del vehículo usuario se logró mediante la implementación de el comando “.move” lo que hace es mover al usuario la cantidad asignada a “x” y a “y”,  ahora mediante el comando “.bind” se logró hacer funcionar las teclas del teclado las flechas en este caso. 
