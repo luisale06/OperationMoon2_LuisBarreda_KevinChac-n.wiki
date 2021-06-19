@@ -3,3 +3,6 @@ Para este caso se implementó mediante el estatuto While cuya función era que l
 
 Vehículo del usuario
 Para el movimiento de del vehículo usuario se logró mediante la implementación de el comando “.move” lo que hace es mover al usuario la cantidad asignada a “x” y a “y”,  ahora mediante el comando “.bind” se logró hacer funcionar las teclas del teclado las flechas en este caso. 
+
+Score y Quicksort
+Lo primero que se hace mediante la lectura del documento o bien archivo de texto, posterior a esto se eliminan alguna información del mismo, como por ejemplo el “/n”, ahora los nombres y los scores de cada jugador se arman en una lista en orden descendente,  ahora a esta lista de jugadores es que se le implementa el Quicksort que funciona mediante la evaluación de los scores que evalúa a cada score nuevo para ver si es mayor a alguno de la lista en caso de serlo este nuevo score si debe estar en la lista, por lo que lo añade a la lista y ahora como la lista tiene que tener 7 scores entonces el Quicksort los ordena y elimina el ultimo de la lista, siguiendo con esto la función busca el score que se acaba de ingresar (busca el índice en el que esta y añade el nombre de jugador en la lista del score.
