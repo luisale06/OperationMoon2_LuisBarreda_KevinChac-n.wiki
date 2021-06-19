@@ -1,0 +1,2 @@
+![Primera ventana y bibliotecas](https://github.com/luisale06/OperationMoon2_LuisBarreda_KevinChac-n/blob/main/img_wiki/1.png)
+Para este primera imagen vemos las bibliotecas que se utilizaron en el código, asi como la ventana de about con sus respectivas funciones, asi como sus labels.
