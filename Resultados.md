@@ -5,4 +5,5 @@ Para la segunda imagen vemos la ventana de instrucciones que viene siendo pareci
 
 ![Funcion para crear los tops ](https://github.com/luisale06/OperationMoon2_LuisBarreda_KevinChac-n/blob/main/img_wiki/3.png)
 ![funcion para crear los tops 2](https://github.com/luisale06/OperationMoon2_LuisBarreda_KevinChac-n/blob/main/img_wiki/4.png)
-Para es
+
+para estas imagenes vemos lo que es la funcion de Top, en la cual lo primero que se realiza  es la lectura del documento o archivo de texto. Posteriormente, se arman dos listas aparte, una de estas con los nombres de los jugadores y la otra con sus respectivos puntajes, seguidamente se evalúa que el puntaje actual sea mayor a alguno de la lista y si esta condición se cumple, se añade a la lista de puntajes (quedando de 8 y no de 7 puntajes). A esta nueva lista se le realiza el algoritmo Quick Sort y al finalizar, se elimina el último de esta. Quedando el puntaje actual ordenado respecto a los otros 6. Se obtiene el índice de este puntaje para añadir el nombre del jugador en la lista de nombres, justo en la posición en la que está el puntaje en la lista de puntajes y se elimina el último nombre también. Finalmente se añade la información necesaria para que el archivo de texto no cambie su disposición y finalmente se añade al archivo ".txt" .
