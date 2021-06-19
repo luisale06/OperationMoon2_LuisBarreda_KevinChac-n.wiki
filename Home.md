@@ -2,7 +2,7 @@ Escuela de Ingeniería en Computadores
 Taller de Programación
 
 
-Proyecto 1
+Proyecto 2
 
 Operation Moon
 
